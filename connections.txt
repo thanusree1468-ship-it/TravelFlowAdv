@@ -1,0 +1,5 @@
+Delhi,Mumbai,1400
+Delhi,Goa,1800
+Mumbai,Goa,600
+Delhi,Chennai,2200
+Mumbai,Chennai,1300

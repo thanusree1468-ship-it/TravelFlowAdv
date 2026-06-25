@@ -1,0 +1,3 @@
+1,Asha Rao,Female,29,101,Economy,4500,CONFIRMED
+2,Vikram Singh,Male,41,102,Business,6200,CONFIRMED
+3,Neha Jain,Female,33,103,Economy,3100,CONFIRMED

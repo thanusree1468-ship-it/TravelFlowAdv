@@ -1,0 +1,5 @@
+101,IndiGo,Delhi,Mumbai,2026-06-01,9,120,4500,180,40
+102,AirIndia,Delhi,Goa,2026-06-02,14,150,6200,150,20
+103,Vistara,Mumbai,Goa,2026-06-02,7,75,3100,160,90
+104,SpiceJet,Delhi,Chennai,2026-06-03,6,160,5400,170,10
+105,IndiGo,Mumbai,Chennai,2026-06-03,18,110,4800,180,60
